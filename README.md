@@ -1,4 +1,6 @@
-# Pure Agent Harness V8.1 — Workspace Awareness, Search, Edit & Sandbox Recovery
+# Pure Agent Harness V8.3 — Workspace Awareness, Search, Edit & Sandbox Recovery
+
+### This projects is an experimental project
 
 A minimal, extendable Python agent harness. **No agent framework dependency.** OpenAI/Ollama model adapters, eight tools, scoped permissions, isolated sessions, shared status board, usage statistics, optional colorful CLI.
 
