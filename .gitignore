@@ -1,0 +1,132 @@
+.agent_state/
+__pycache__/
+*.pyc
+.env
+
+.agent_workspaces/
+
+
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.hypothesis/
+
+# =========================
+# Virtual environments
+# =========================
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# Secrets & Credentials
+# =========================
+.env
+.env.*
+!.env.example
+!.env.template
+
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+
+credentials.json
+secrets.json
+secrets.yaml
+secrets.yml
+secrets.toml
+service-account*.json
+.netrc
+.ssh/
+
+# =========================
+# Build & Distribution
+# =========================
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+
+# =========================
+# Database & Backups
+# =========================
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-wal
+*.db-shm
+*.dump
+*.bak
+*.backup
+
+# =========================
+# Logs & Temporary Files
+# =========================
+logs/
+*.log
+*.tmp
+*.swp
+*.swo
+tmp/
+temp/
+
+# =========================
+# Test & Coverage
+# =========================
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.tox/
+.nox/
+
+# =========================
+# IDE & Editors
+# =========================
+.idea/
+.vscode/
+.history/
+*.iml
+
+# =========================
+# Operating System
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Node.js
+# =========================
+node_modules/
+npm-debug.log*
+.next/
+
+# =========================
+# Local Docker Data
+# =========================
+docker-compose.override.yml
+compose.override.yaml
+
+# =========================
+# AI Agent Harness
+# =========================
+.agent_state/
+.agent_workspaces/
+.claude/settings.local.json
+/workspace/

@@ -1,0 +1,7 @@
+# Demo image for a generic coding agent. Network remains disabled at runtime.
+# Build requires network once: docker build -f Dockerfile.sandbox -t pure-agent-sandbox:v1 .
+FROM python:3.12-slim-bookworm
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    git nodejs npm ca-certificates && rm -rf /var/lib/apt/lists/* \
+    && pip install --no-cache-dir pytest
+WORKDIR /workspace
